@@ -1,0 +1,1233 @@
+{
+  "exported_at": "2026-12-06T11:10:10.966020+00:00",
+  "table_counts": {
+    "dim_customer_scd2": 743,
+    "dim_product": 120,
+    "fact_sales": 4445,
+    "quarantine_transactions": 40,
+    "mart_customer_ltv": 568,
+    "mart_monthly_cohort_revenue": 1,
+    "mart_category_performance": 25
+  },
+  "batch_log": [
+    {
+      "batch_id": "day_01",
+      "status": "SUCCESS",
+      "raw_transactions": 1000,
+      "staged_transactions": 1000,
+      "fact_rows_total": 1000,
+      "quarantined_rows_total": 0
+    },
+    {
+      "batch_id": "day_02",
+      "status": "SUCCESS",
+      "raw_transactions": 1035,
+      "staged_transactions": 1000,
+      "fact_rows_total": 2000,
+      "quarantined_rows_total": 0
+    },
+    {
+      "batch_id": "day_03",
+      "status": "SUCCESS",
+      "raw_transactions": 1040,
+      "staged_transactions": 1040,
+      "fact_rows_total": 3000,
+      "quarantined_rows_total": 40
+    },
+    {
+      "batch_id": "day_04",
+      "status": "SUCCESS",
+      "raw_transactions": 1045,
+      "staged_transactions": 1045,
+      "fact_rows_total": 4445,
+      "quarantined_rows_total": 40
+    },
+    {
+      "batch_id": "day_05",
+      "status": "SUCCESS",
+      "raw_transactions": 420,
+      "staged_transactions": 420,
+      "fact_rows_total": 4445,
+      "quarantined_rows_total": 40
+    }
+  ],
+  "daily_revenue": [
+    {
+      "order_date": "2026-12-01",
+      "orders": 1000,
+      "revenue": 312942.44
+    },
+    {
+      "order_date": "2026-12-02",
+      "orders": 1013,
+      "revenue": 313449.0
+    },
+    {
+      "order_date": "2026-12-03",
+      "orders": 1012,
+      "revenue": 309021.66
+    },
+    {
+      "order_date": "2026-12-04",
+      "orders": 1000,
+      "revenue": 317324.39
+    },
+    {
+      "order_date": "2026-12-05",
+      "orders": 420,
+      "revenue": 51375.73
+    }
+  ],
+  "category_performance": [
+    {
+      "order_date": "2026-12-01",
+      "category": "Fitness",
+      "total_orders": 270,
+      "units_sold": 685,
+      "daily_revenue": 87087.39,
+      "rolling_7d_avg_revenue": 87087.39,
+      "daily_category_rank": 1
+    },
+    {
+      "order_date": "2026-12-01",
+      "category": "Books",
+      "total_orders": 215,
+      "units_sold": 554,
+      "daily_revenue": 73049.78,
+      "rolling_7d_avg_revenue": 73049.78,
+      "daily_category_rank": 2
+    },
+    {
+      "order_date": "2026-12-01",
+      "category": "Electronics",
+      "total_orders": 181,
+      "units_sold": 417,
+      "daily_revenue": 51697.89,
+      "rolling_7d_avg_revenue": 51697.89,
+      "daily_category_rank": 3
+    },
+    {
+      "order_date": "2026-12-01",
+      "category": "Home",
+      "total_orders": 164,
+      "units_sold": 425,
+      "daily_revenue": 51292.01,
+      "rolling_7d_avg_revenue": 51292.01,
+      "daily_category_rank": 4
+    },
+    {
+      "order_date": "2026-12-01",
+      "category": "Apparel",
+      "total_orders": 170,
+      "units_sold": 425,
+      "daily_revenue": 49815.37,
+      "rolling_7d_avg_revenue": 49815.37,
+      "daily_category_rank": 5
+    },
+    {
+      "order_date": "2026-12-02",
+      "category": "Fitness",
+      "total_orders": 256,
+      "units_sold": 667,
+      "daily_revenue": 91270.38,
+      "rolling_7d_avg_revenue": 89178.89,
+      "daily_category_rank": 1
+    },
+    {
+      "order_date": "2026-12-02",
+      "category": "Books",
+      "total_orders": 198,
+      "units_sold": 476,
+      "daily_revenue": 61123.03,
+      "rolling_7d_avg_revenue": 67086.41,
+      "daily_category_rank": 2
+    },
+    {
+      "order_date": "2026-12-02",
+      "category": "Apparel",
+      "total_orders": 203,
+      "units_sold": 518,
+      "daily_revenue": 59960.49,
+      "rolling_7d_avg_revenue": 54887.93,
+      "daily_category_rank": 3
+    },
+    {
+      "order_date": "2026-12-02",
+      "category": "Electronics",
+      "total_orders": 183,
+      "units_sold": 447,
+      "daily_revenue": 53531.34,
+      "rolling_7d_avg_revenue": 52614.62,
+      "daily_category_rank": 4
+    },
+    {
+      "order_date": "2026-12-02",
+      "category": "Home",
+      "total_orders": 173,
+      "units_sold": 421,
+      "daily_revenue": 47563.76,
+      "rolling_7d_avg_revenue": 49427.89,
+      "daily_category_rank": 5
+    },
+    {
+      "order_date": "2026-12-03",
+      "category": "Fitness",
+      "total_orders": 266,
+      "units_sold": 665,
+      "daily_revenue": 86563.61,
+      "rolling_7d_avg_revenue": 88307.13,
+      "daily_category_rank": 1
+    },
+    {
+      "order_date": "2026-12-03",
+      "category": "Books",
+      "total_orders": 205,
+      "units_sold": 478,
+      "daily_revenue": 63355.62,
+      "rolling_7d_avg_revenue": 65842.81,
+      "daily_category_rank": 2
+    },
+    {
+      "order_date": "2026-12-03",
+      "category": "Home",
+      "total_orders": 190,
+      "units_sold": 483,
+      "daily_revenue": 60716.02,
+      "rolling_7d_avg_revenue": 53190.6,
+      "daily_category_rank": 3
+    },
+    {
+      "order_date": "2026-12-03",
+      "category": "Electronics",
+      "total_orders": 172,
+      "units_sold": 422,
+      "daily_revenue": 50885.95,
+      "rolling_7d_avg_revenue": 52038.39,
+      "daily_category_rank": 4
+    },
+    {
+      "order_date": "2026-12-03",
+      "category": "Apparel",
+      "total_orders": 179,
+      "units_sold": 447,
+      "daily_revenue": 47500.46,
+      "rolling_7d_avg_revenue": 52425.44,
+      "daily_category_rank": 5
+    },
+    {
+      "order_date": "2026-12-04",
+      "category": "Books",
+      "total_orders": 255,
+      "units_sold": 647,
+      "daily_revenue": 87503.61,
+      "rolling_7d_avg_revenue": 71258.01,
+      "daily_category_rank": 1
+    },
+    {
+      "order_date": "2026-12-04",
+      "category": "Fitness",
+      "total_orders": 247,
+      "units_sold": 614,
+      "daily_revenue": 80688.84,
+      "rolling_7d_avg_revenue": 86402.56,
+      "daily_category_rank": 2
+    },
+    {
+      "order_date": "2026-12-04",
+      "category": "Home",
+      "total_orders": 176,
+      "units_sold": 446,
+      "daily_revenue": 57452.43,
+      "rolling_7d_avg_revenue": 54256.06,
+      "daily_category_rank": 3
+    },
+    {
+      "order_date": "2026-12-04",
+      "category": "Apparel",
+      "total_orders": 172,
+      "units_sold": 438,
+      "daily_revenue": 49698.11,
+      "rolling_7d_avg_revenue": 51743.61,
+      "daily_category_rank": 4
+    },
+    {
+      "order_date": "2026-12-04",
+      "category": "Electronics",
+      "total_orders": 150,
+      "units_sold": 357,
+      "daily_revenue": 41981.4,
+      "rolling_7d_avg_revenue": 49524.15,
+      "daily_category_rank": 5
+    },
+    {
+      "order_date": "2026-12-05",
+      "category": "Books",
+      "total_orders": 106,
+      "units_sold": 106,
+      "daily_revenue": 13622.44,
+      "rolling_7d_avg_revenue": 59730.9,
+      "daily_category_rank": 1
+    },
+    {
+      "order_date": "2026-12-05",
+      "category": "Fitness",
+      "total_orders": 98,
+      "units_sold": 98,
+      "daily_revenue": 12789.08,
+      "rolling_7d_avg_revenue": 71679.86,
+      "daily_category_rank": 2
+    },
+    {
+      "order_date": "2026-12-05",
+      "category": "Apparel",
+      "total_orders": 90,
+      "units_sold": 90,
+      "daily_revenue": 9309.84,
+      "rolling_7d_avg_revenue": 43256.85,
+      "daily_category_rank": 3
+    },
+    {
+      "order_date": "2026-12-05",
+      "category": "Home",
+      "total_orders": 65,
+      "units_sold": 65,
+      "daily_revenue": 9033.14,
+      "rolling_7d_avg_revenue": 45211.47,
+      "daily_category_rank": 4
+    },
+    {
+      "order_date": "2026-12-05",
+      "category": "Electronics",
+      "total_orders": 61,
+      "units_sold": 61,
+      "daily_revenue": 6621.23,
+      "rolling_7d_avg_revenue": 40943.56,
+      "daily_category_rank": 5
+    }
+  ],
+  "top_customers_ltv": [
+    {
+      "customer_id": "CUST-00158",
+      "full_name": "Customer 00158",
+      "city": "Chicago, IL",
+      "current_tier": "Gold",
+      "total_orders": 18,
+      "lifetime_revenue": 6582.99,
+      "revenue_rank": 1
+    },
+    {
+      "customer_id": "CUST-00091",
+      "full_name": "Customer 00091",
+      "city": "Chicago, IL",
+      "current_tier": "Silver",
+      "total_orders": 15,
+      "lifetime_revenue": 6319.35,
+      "revenue_rank": 2
+    },
+    {
+      "customer_id": "CUST-00238",
+      "full_name": "Customer 00238",
+      "city": "Denver, CO",
+      "current_tier": "Gold",
+      "total_orders": 16,
+      "lifetime_revenue": 6133.43,
+      "revenue_rank": 3
+    },
+    {
+      "customer_id": "CUST-00096",
+      "full_name": "Customer 00096",
+      "city": "Denver, CO",
+      "current_tier": "Gold",
+      "total_orders": 13,
+      "lifetime_revenue": 6062.28,
+      "revenue_rank": 4
+    },
+    {
+      "customer_id": "CUST-00254",
+      "full_name": "Customer 00254",
+      "city": "Seattle, WA",
+      "current_tier": "Bronze",
+      "total_orders": 17,
+      "lifetime_revenue": 5944.36,
+      "revenue_rank": 5
+    },
+    {
+      "customer_id": "CUST-00047",
+      "full_name": "Customer 00047",
+      "city": "New York, NY",
+      "current_tier": "Platinum",
+      "total_orders": 17,
+      "lifetime_revenue": 5856.88,
+      "revenue_rank": 6
+    },
+    {
+      "customer_id": "CUST-00170",
+      "full_name": "Customer 00170",
+      "city": "New York, NY",
+      "current_tier": "Bronze",
+      "total_orders": 14,
+      "lifetime_revenue": 5825.49,
+      "revenue_rank": 7
+    },
+    {
+      "customer_id": "CUST-00153",
+      "full_name": "Customer 00153",
+      "city": "Denver, CO",
+      "current_tier": "Bronze",
+      "total_orders": 16,
+      "lifetime_revenue": 5733.85,
+      "revenue_rank": 8
+    },
+    {
+      "customer_id": "CUST-00388",
+      "full_name": "Customer 00388",
+      "city": "Chicago, IL",
+      "current_tier": "Bronze",
+      "total_orders": 13,
+      "lifetime_revenue": 5627.2,
+      "revenue_rank": 9
+    },
+    {
+      "customer_id": "CUST-00217",
+      "full_name": "Customer 00217",
+      "city": "Chicago, IL",
+      "current_tier": "Gold",
+      "total_orders": 17,
+      "lifetime_revenue": 5454.51,
+      "revenue_rank": 10
+    }
+  ],
+  "scd2_samples": [
+    {
+      "customer_id": "CUST-00030",
+      "address": "721 Market St",
+      "city": "Chicago, IL",
+      "tier": "Silver",
+      "effective_from": "2026-12-01T07:59:34",
+      "effective_to": "2026-12-03T07:06:30",
+      "is_current": false,
+      "batch_id": "day_01"
+    },
+    {
+      "customer_id": "CUST-00030",
+      "address": "878 Oak Ave",
+      "city": "Denver, CO",
+      "tier": "Gold",
+      "effective_from": "2026-12-03T07:06:30",
+      "effective_to": "2026-12-05T08:27:39",
+      "is_current": false,
+      "batch_id": "day_03"
+    },
+    {
+      "customer_id": "CUST-00030",
+      "address": "965 Oak Ave",
+      "city": "Chicago, IL",
+      "tier": "Platinum",
+      "effective_from": "2026-12-05T08:27:39",
+      "effective_to": null,
+      "is_current": true,
+      "batch_id": "day_05"
+    },
+    {
+      "customer_id": "CUST-00066",
+      "address": "440 Market St",
+      "city": "Austin, TX",
+      "tier": "Silver",
+      "effective_from": "2026-12-01T07:17:10",
+      "effective_to": "2026-12-02T10:56:28",
+      "is_current": false,
+      "batch_id": "day_01"
+    },
+    {
+      "customer_id": "CUST-00066",
+      "address": "310 Oak Ave",
+      "city": "New York, NY",
+      "tier": "Gold",
+      "effective_from": "2026-12-02T10:56:28",
+      "effective_to": "2026-12-04T08:30:44",
+      "is_current": false,
+      "batch_id": "day_02"
+    },
+    {
+      "customer_id": "CUST-00066",
+      "address": "639 Oak Ave",
+      "city": "Denver, CO",
+      "tier": "Platinum",
+      "effective_from": "2026-12-04T08:30:44",
+      "effective_to": null,
+      "is_current": true,
+      "batch_id": "day_04"
+    },
+    {
+      "customer_id": "CUST-00088",
+      "address": "836 Market St",
+      "city": "New York, NY",
+      "tier": "Gold",
+      "effective_from": "2026-12-01T09:53:58",
+      "effective_to": "2026-12-02T07:57:11",
+      "is_current": false,
+      "batch_id": "day_01"
+    },
+    {
+      "customer_id": "CUST-00088",
+      "address": "284 Oak Ave",
+      "city": "Chicago, IL",
+      "tier": "Platinum",
+      "effective_from": "2026-12-02T07:57:11",
+      "effective_to": "2026-12-05T09:17:51",
+      "is_current": false,
+      "batch_id": "day_02"
+    },
+    {
+      "customer_id": "CUST-00088",
+      "address": "707 Oak Ave",
+      "city": "Austin, TX",
+      "tier": "Gold",
+      "effective_from": "2026-12-05T09:17:51",
+      "effective_to": null,
+      "is_current": true,
+      "batch_id": "day_05"
+    },
+    {
+      "customer_id": "CUST-00160",
+      "address": "814 Market St",
+      "city": "Chicago, IL",
+      "tier": "Bronze",
+      "effective_from": "2026-12-01T09:14:54",
+      "effective_to": "2026-12-03T10:31:00",
+      "is_current": false,
+      "batch_id": "day_01"
+    },
+    {
+      "customer_id": "CUST-00160",
+      "address": "713 Oak Ave",
+      "city": "Austin, TX",
+      "tier": "Silver",
+      "effective_from": "2026-12-03T10:31:00",
+      "effective_to": "2026-12-04T10:18:28",
+      "is_current": false,
+      "batch_id": "day_03"
+    },
+    {
+      "customer_id": "CUST-00160",
+      "address": "628 Oak Ave",
+      "city": "Chicago, IL",
+      "tier": "Gold",
+      "effective_from": "2026-12-04T10:18:28",
+      "effective_to": null,
+      "is_current": true,
+      "batch_id": "day_04"
+    },
+    {
+      "customer_id": "CUST-00191",
+      "address": "564 Market St",
+      "city": "Denver, CO",
+      "tier": "Silver",
+      "effective_from": "2026-12-01T09:37:47",
+      "effective_to": "2026-12-04T08:54:55",
+      "is_current": false,
+      "batch_id": "day_01"
+    },
+    {
+      "customer_id": "CUST-00191",
+      "address": "745 Oak Ave",
+      "city": "Seattle, WA",
+      "tier": "Gold",
+      "effective_from": "2026-12-04T08:54:55",
+      "effective_to": "2026-12-05T08:11:40",
+      "is_current": false,
+      "batch_id": "day_04"
+    },
+    {
+      "customer_id": "CUST-00191",
+      "address": "320 Oak Ave",
+      "city": "Austin, TX",
+      "tier": "Platinum",
+      "effective_from": "2026-12-05T08:11:40",
+      "effective_to": null,
+      "is_current": true,
+      "batch_id": "day_05"
+    }
+  ],
+  "dq_summary": {
+    "total_checks": 40,
+    "passed_checks": 35,
+    "failed_checks": 5,
+    "overall_status": "INCIDENTS_DETECTED"
+  },
+  "dq_results": [
+    {
+      "batch_id": "day_01",
+      "rule_id": "anomaly_daily_revenue_drop",
+      "name": "Anomaly Detection: >30% Day-over-Day Revenue Drop",
+      "category": "Anomaly Detection",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
+      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+    },
+    {
+      "batch_id": "day_01",
+      "rule_id": "completeness_null_critical_keys",
+      "name": "Staging Completeness: Null Critical Keys",
+      "category": "Completeness",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+    },
+    {
+      "batch_id": "day_01",
+      "rule_id": "referential_integrity_fact_sks",
+      "name": "Warehouse Referential Integrity: Orphan Surrogate Keys",
+      "category": "Referential Integrity",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
+      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+    },
+    {
+      "batch_id": "day_01",
+      "rule_id": "referential_integrity_staging_fks",
+      "name": "Staging Referential Integrity: Orphan Foreign Keys",
+      "category": "Referential Integrity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+    },
+    {
+      "batch_id": "day_01",
+      "rule_id": "uniqueness_fact_sales_pk",
+      "name": "Warehouse Uniqueness: Duplicate Fact Primary Keys",
+      "category": "Uniqueness",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
+      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+    },
+    {
+      "batch_id": "day_01",
+      "rule_id": "uniqueness_raw_transactions",
+      "name": "Inbound Uniqueness: Duplicate Transaction IDs",
+      "category": "Uniqueness",
+      "severity": "MEDIUM",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
+      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+    },
+    {
+      "batch_id": "day_01",
+      "rule_id": "validity_future_transaction_dates",
+      "name": "Staging Validity: Future Transaction Timestamps",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check client timezone conversion and clock skew at checkout service.",
+      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+    },
+    {
+      "batch_id": "day_01",
+      "rule_id": "validity_negative_quantity_or_price",
+      "name": "Staging Validity: Non-Positive Quantity or Unit Price",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
+      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+    },
+    {
+      "batch_id": "day_02",
+      "rule_id": "anomaly_daily_revenue_drop",
+      "name": "Anomaly Detection: >30% Day-over-Day Revenue Drop",
+      "category": "Anomaly Detection",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
+      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+    },
+    {
+      "batch_id": "day_02",
+      "rule_id": "completeness_null_critical_keys",
+      "name": "Staging Completeness: Null Critical Keys",
+      "category": "Completeness",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+    },
+    {
+      "batch_id": "day_02",
+      "rule_id": "referential_integrity_fact_sks",
+      "name": "Warehouse Referential Integrity: Orphan Surrogate Keys",
+      "category": "Referential Integrity",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
+      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+    },
+    {
+      "batch_id": "day_02",
+      "rule_id": "referential_integrity_staging_fks",
+      "name": "Staging Referential Integrity: Orphan Foreign Keys",
+      "category": "Referential Integrity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+    },
+    {
+      "batch_id": "day_02",
+      "rule_id": "uniqueness_fact_sales_pk",
+      "name": "Warehouse Uniqueness: Duplicate Fact Primary Keys",
+      "category": "Uniqueness",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
+      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+    },
+    {
+      "batch_id": "day_02",
+      "rule_id": "uniqueness_raw_transactions",
+      "name": "Inbound Uniqueness: Duplicate Transaction IDs",
+      "category": "Uniqueness",
+      "severity": "MEDIUM",
+      "status": "FAIL",
+      "failing_count": 35,
+      "sample_failing_ids": [
+        "TXN-20261202-001015",
+        "TXN-20261202-001759",
+        "TXN-20261202-001950",
+        "TXN-20261202-001175",
+        "TXN-20261202-001475"
+      ],
+      "sample_details": [
+        {
+          "failing_id": "TXN-20261202-001015",
+          "duplicate_count": 2,
+          "batch_id": "day_02"
+        },
+        {
+          "failing_id": "TXN-20261202-001759",
+          "duplicate_count": 2,
+          "batch_id": "day_02"
+        },
+        {
+          "failing_id": "TXN-20261202-001950",
+          "duplicate_count": 2,
+          "batch_id": "day_02"
+        },
+        {
+          "failing_id": "TXN-20261202-001175",
+          "duplicate_count": 2,
+          "batch_id": "day_02"
+        },
+        {
+          "failing_id": "TXN-20261202-001475",
+          "duplicate_count": 2,
+          "batch_id": "day_02"
+        }
+      ],
+      "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
+      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+    },
+    {
+      "batch_id": "day_02",
+      "rule_id": "validity_future_transaction_dates",
+      "name": "Staging Validity: Future Transaction Timestamps",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check client timezone conversion and clock skew at checkout service.",
+      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+    },
+    {
+      "batch_id": "day_02",
+      "rule_id": "validity_negative_quantity_or_price",
+      "name": "Staging Validity: Non-Positive Quantity or Unit Price",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
+      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+    },
+    {
+      "batch_id": "day_03",
+      "rule_id": "anomaly_daily_revenue_drop",
+      "name": "Anomaly Detection: >30% Day-over-Day Revenue Drop",
+      "category": "Anomaly Detection",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
+      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+    },
+    {
+      "batch_id": "day_03",
+      "rule_id": "completeness_null_critical_keys",
+      "name": "Staging Completeness: Null Critical Keys",
+      "category": "Completeness",
+      "severity": "HIGH",
+      "status": "FAIL",
+      "failing_count": 15,
+      "sample_failing_ids": [
+        "TXN-NULLFK-0001",
+        "TXN-NULLFK-0004",
+        "TXN-NULLFK-0010",
+        "TXN-NULLFK-0014",
+        "TXN-NULLFK-0002"
+      ],
+      "sample_details": [
+        {
+          "failing_id": "TXN-NULLFK-0001",
+          "customer_id": "CUST-00148",
+          "product_id": null,
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NULLFK-0004",
+          "customer_id": null,
+          "product_id": "PROD-0004",
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NULLFK-0010",
+          "customer_id": null,
+          "product_id": "PROD-0041",
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NULLFK-0014",
+          "customer_id": null,
+          "product_id": "PROD-0090",
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NULLFK-0002",
+          "customer_id": null,
+          "product_id": "PROD-0004",
+          "batch_id": "day_03"
+        }
+      ],
+      "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+    },
+    {
+      "batch_id": "day_03",
+      "rule_id": "referential_integrity_fact_sks",
+      "name": "Warehouse Referential Integrity: Orphan Surrogate Keys",
+      "category": "Referential Integrity",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
+      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+    },
+    {
+      "batch_id": "day_03",
+      "rule_id": "referential_integrity_staging_fks",
+      "name": "Staging Referential Integrity: Orphan Foreign Keys",
+      "category": "Referential Integrity",
+      "severity": "HIGH",
+      "status": "FAIL",
+      "failing_count": 10,
+      "sample_failing_ids": [
+        "TXN-ORPHAN-0004",
+        "TXN-ORPHAN-0005",
+        "TXN-ORPHAN-0007",
+        "TXN-ORPHAN-0003",
+        "TXN-ORPHAN-0008"
+      ],
+      "sample_details": [
+        {
+          "failing_id": "TXN-ORPHAN-0004",
+          "customer_id": "CUST-UNKNOWN-904",
+          "product_id": "PROD-0058",
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-ORPHAN-0005",
+          "customer_id": "CUST-UNKNOWN-905",
+          "product_id": "PROD-0082",
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-ORPHAN-0007",
+          "customer_id": "CUST-UNKNOWN-907",
+          "product_id": "PROD-0004",
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-ORPHAN-0003",
+          "customer_id": "CUST-UNKNOWN-903",
+          "product_id": "PROD-0080",
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-ORPHAN-0008",
+          "customer_id": "CUST-UNKNOWN-908",
+          "product_id": "PROD-0100",
+          "batch_id": "day_03"
+        }
+      ],
+      "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+    },
+    {
+      "batch_id": "day_03",
+      "rule_id": "uniqueness_fact_sales_pk",
+      "name": "Warehouse Uniqueness: Duplicate Fact Primary Keys",
+      "category": "Uniqueness",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
+      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+    },
+    {
+      "batch_id": "day_03",
+      "rule_id": "uniqueness_raw_transactions",
+      "name": "Inbound Uniqueness: Duplicate Transaction IDs",
+      "category": "Uniqueness",
+      "severity": "MEDIUM",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
+      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+    },
+    {
+      "batch_id": "day_03",
+      "rule_id": "validity_future_transaction_dates",
+      "name": "Staging Validity: Future Transaction Timestamps",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check client timezone conversion and clock skew at checkout service.",
+      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+    },
+    {
+      "batch_id": "day_03",
+      "rule_id": "validity_negative_quantity_or_price",
+      "name": "Staging Validity: Non-Positive Quantity or Unit Price",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "FAIL",
+      "failing_count": 15,
+      "sample_failing_ids": [
+        "TXN-NEGQTY-0011",
+        "TXN-NEGQTY-0002",
+        "TXN-NEGQTY-0004",
+        "TXN-NEGQTY-0007",
+        "TXN-NEGQTY-0012"
+      ],
+      "sample_details": [
+        {
+          "failing_id": "TXN-NEGQTY-0011",
+          "quantity": -5,
+          "unit_price": 66.51,
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NEGQTY-0002",
+          "quantity": -2,
+          "unit_price": 107.27,
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NEGQTY-0004",
+          "quantity": -3,
+          "unit_price": 73.97,
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NEGQTY-0007",
+          "quantity": -5,
+          "unit_price": 23.57,
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NEGQTY-0012",
+          "quantity": -2,
+          "unit_price": 118.75,
+          "batch_id": "day_03"
+        }
+      ],
+      "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
+      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+    },
+    {
+      "batch_id": "day_04",
+      "rule_id": "anomaly_daily_revenue_drop",
+      "name": "Anomaly Detection: >30% Day-over-Day Revenue Drop",
+      "category": "Anomaly Detection",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
+      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+    },
+    {
+      "batch_id": "day_04",
+      "rule_id": "completeness_null_critical_keys",
+      "name": "Staging Completeness: Null Critical Keys",
+      "category": "Completeness",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+    },
+    {
+      "batch_id": "day_04",
+      "rule_id": "referential_integrity_fact_sks",
+      "name": "Warehouse Referential Integrity: Orphan Surrogate Keys",
+      "category": "Referential Integrity",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
+      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+    },
+    {
+      "batch_id": "day_04",
+      "rule_id": "referential_integrity_staging_fks",
+      "name": "Staging Referential Integrity: Orphan Foreign Keys",
+      "category": "Referential Integrity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+    },
+    {
+      "batch_id": "day_04",
+      "rule_id": "uniqueness_fact_sales_pk",
+      "name": "Warehouse Uniqueness: Duplicate Fact Primary Keys",
+      "category": "Uniqueness",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
+      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+    },
+    {
+      "batch_id": "day_04",
+      "rule_id": "uniqueness_raw_transactions",
+      "name": "Inbound Uniqueness: Duplicate Transaction IDs",
+      "category": "Uniqueness",
+      "severity": "MEDIUM",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
+      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+    },
+    {
+      "batch_id": "day_04",
+      "rule_id": "validity_future_transaction_dates",
+      "name": "Staging Validity: Future Transaction Timestamps",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check client timezone conversion and clock skew at checkout service.",
+      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+    },
+    {
+      "batch_id": "day_04",
+      "rule_id": "validity_negative_quantity_or_price",
+      "name": "Staging Validity: Non-Positive Quantity or Unit Price",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
+      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+    },
+    {
+      "batch_id": "day_05",
+      "rule_id": "anomaly_daily_revenue_drop",
+      "name": "Anomaly Detection: >30% Day-over-Day Revenue Drop",
+      "category": "Anomaly Detection",
+      "severity": "CRITICAL",
+      "status": "FAIL",
+      "failing_count": 1,
+      "sample_failing_ids": [
+        "2026-12-05"
+      ],
+      "sample_details": [
+        {
+          "failing_id": "2026-12-05",
+          "daily_revenue": 51375.73,
+          "prev_day_revenue": 317324.39,
+          "daily_orders": 420,
+          "pct_change": -83.81
+        }
+      ],
+      "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
+      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+    },
+    {
+      "batch_id": "day_05",
+      "rule_id": "completeness_null_critical_keys",
+      "name": "Staging Completeness: Null Critical Keys",
+      "category": "Completeness",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+    },
+    {
+      "batch_id": "day_05",
+      "rule_id": "referential_integrity_fact_sks",
+      "name": "Warehouse Referential Integrity: Orphan Surrogate Keys",
+      "category": "Referential Integrity",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
+      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+    },
+    {
+      "batch_id": "day_05",
+      "rule_id": "referential_integrity_staging_fks",
+      "name": "Staging Referential Integrity: Orphan Foreign Keys",
+      "category": "Referential Integrity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
+      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+    },
+    {
+      "batch_id": "day_05",
+      "rule_id": "uniqueness_fact_sales_pk",
+      "name": "Warehouse Uniqueness: Duplicate Fact Primary Keys",
+      "category": "Uniqueness",
+      "severity": "CRITICAL",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
+      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+    },
+    {
+      "batch_id": "day_05",
+      "rule_id": "uniqueness_raw_transactions",
+      "name": "Inbound Uniqueness: Duplicate Transaction IDs",
+      "category": "Uniqueness",
+      "severity": "MEDIUM",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
+      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+    },
+    {
+      "batch_id": "day_05",
+      "rule_id": "validity_future_transaction_dates",
+      "name": "Staging Validity: Future Transaction Timestamps",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Check client timezone conversion and clock skew at checkout service.",
+      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+    },
+    {
+      "batch_id": "day_05",
+      "rule_id": "validity_negative_quantity_or_price",
+      "name": "Staging Validity: Non-Positive Quantity or Unit Price",
+      "category": "Validity",
+      "severity": "HIGH",
+      "status": "PASS",
+      "failing_count": 0,
+      "sample_failing_ids": [],
+      "sample_details": [],
+      "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
+      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+    }
+  ]
+}

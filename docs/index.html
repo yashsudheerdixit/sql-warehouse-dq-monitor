@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SQL Warehouse &amp; Data Quality Monitor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="badge-live">DUCKDB + PURE SQL + DQ GATE</span>
+        <div>
+          <h1>sql-warehouse-dq-monitor</h1>
+          <p class="subtitle">
+            Incremental Star Schema, SCD Type 2 &amp; Automated Data Quality Incident Monitoring
+          </p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span id="exported-at" class="meta-pill">Loading metrics&hellip;</span>
+        <a
+          class="btn-github"
+          href="https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Source on GitHub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="kpi-grid">
+      <article class="kpi-card">
+        <span class="kpi-label">Fact Sales Rows</span>
+        <strong id="kpi-facts" class="kpi-value text-sky">&mdash;</strong>
+        <span class="kpi-foot">Idempotent ON CONFLICT upserts</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">SCD2 Customer Versions</span>
+        <strong id="kpi-scd2" class="kpi-value text-emerald">&mdash;</strong>
+        <span class="kpi-foot">Tracked address &amp; tier history</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Quarantined Bad Rows</span>
+        <strong id="kpi-quarantine" class="kpi-value text-amber">&mdash;</strong>
+        <span class="kpi-foot">Null FKs, orphans &amp; negative qty</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">DQ Gate Status</span>
+        <strong id="kpi-dq-status" class="kpi-value text-rose">&mdash;</strong>
+        <span id="kpi-dq-counts" class="kpi-foot">&mdash;</span>
+      </article>
+    </section>
+
+    <section class="charts-grid">
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Daily Warehouse Revenue (Day 5 Drop Anomaly Highlighted)</h2>
+            <p class="panel-subtitle">SQL <code>LAG()</code> detects &gt;30% DoD revenue drops</p>
+          </div>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="revenue-chart"></canvas>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Category Revenue (Latest Day)</h2>
+            <p class="panel-subtitle">From <code>mart_category_performance</code></p>
+          </div>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="category-chart"></canvas>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Automated Data Quality Incidents &amp; Checks</h2>
+          <p class="panel-subtitle">Generated from <code>config/dq_rules.yaml</code> &rarr; <code>reports/dq_incident_report.md</code></p>
+        </div>
+        <select id="status-filter" class="select-input" aria-label="Filter DQ rules by status">
+          <option value="FAIL">Failures Only (Incidents)</option>
+          <option value="ALL">All 40 Checks</option>
+          <option value="PASS">Passed Only</option>
+        </select>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Batch</th>
+              <th>Rule</th>
+              <th>Category</th>
+              <th>Severity</th>
+              <th>Status</th>
+              <th class="num">Failing Rows</th>
+              <th>Sample Failing IDs</th>
+            </tr>
+          </thead>
+          <tbody id="dq-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>SCD Type 2 Customer History (Sample)</h2>
+          <p class="panel-subtitle">Old versions closed (<code>is_current = FALSE</code>), new profile versions opened</p>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Customer ID</th>
+              <th>Address</th>
+              <th>City</th>
+              <th>Tier</th>
+              <th>Effective From</th>
+              <th>Effective To</th>
+              <th>Current?</th>
+              <th>Batch</th>
+            </tr>
+          </thead>
+          <tbody id="scd2-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        Exported from DuckDB (`warehouse/analytics.duckdb`) via <code>python -m src.export_dashboard_data</code>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
