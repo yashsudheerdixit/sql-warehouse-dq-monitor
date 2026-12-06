@@ -154,5 +154,5 @@ ORDER BY order_date DESC, daily_category_rank ASC;
 - **Failing Row Count**: `15`
 
 ### 5. [CRITICAL] Anomaly Detection: >30% Day-over-Day Revenue Drop (`day_05`)
-- **Failing Row Count**: `1` (`2026-12-05`: $51,375.73 vs $317,324.39 on `2026-12-04`, `-83.81%`)
+- **Failing Row Count**: `1` (`2026-12-02`: $51,375.73 vs $317,324.39 on `2026-12-01`, `-83.81%`)
 ```

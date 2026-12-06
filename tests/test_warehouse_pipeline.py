@@ -350,8 +350,54 @@ def test_five_day_simulation_and_day4_rerun_idempotency(tmp_path: Path) -> None:
     try:
         after_facts = conn.execute("SELECT COUNT(*) FROM fact_sales").fetchone()[0]
         after_scd2 = conn.execute("SELECT COUNT(*) FROM dim_customer_scd2").fetchone()[0]
+        cohort_rows = conn.execute(
+            "SELECT cohort_month, activity_month, prev_month_revenue FROM mart_monthly_cohort_revenue ORDER BY cohort_month, activity_month"
+        ).fetchall()
     finally:
         conn.close()
 
     assert before_facts == after_facts
     assert before_scd2 == after_scd2
+    assert len(cohort_rows) >= 3
+    assert any(row[2] is not None for row in cohort_rows)
+
+
+def test_multiple_null_pk_rows_in_same_batch_do_not_collide_in_quarantine(tmp_path: Path) -> None:
+    incoming = tmp_path / "incoming"
+    db_path = tmp_path / "analytics.duckdb"
+    reports = tmp_path / "reports"
+    _seed_custom_two_day_batches(incoming)
+
+    _write_csv(
+        incoming / "day_03" / "customers.csv",
+        ["customer_id", "full_name", "email", "address", "city", "tier", "updated_at"],
+        [],
+    )
+    _write_csv(
+        incoming / "day_03" / "products.csv",
+        ["product_id", "product_name", "category", "unit_price", "stock_qty", "snapshot_at"],
+        [],
+    )
+    _write_csv(
+        incoming / "day_03" / "transactions.csv",
+        [
+            "transaction_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "order_status",
+            "transaction_ts",
+        ],
+        [
+            ["", "CUST-1", "PROD-1", "1", "50.00", "0.0", "card", "completed", "2026-12-03 10:00:00"],
+            ["", "CUST-1", "PROD-1", "2", "50.00", "0.0", "card", "completed", "2026-12-03 11:00:00"],
+        ],
+    )
+
+    run_batch(db_path=db_path, incoming_dir=incoming, batch_id="day_01", reports_dir=reports)
+    run_batch(db_path=db_path, incoming_dir=incoming, batch_id="day_02", reports_dir=reports)
+    summary, _ = run_batch(db_path=db_path, incoming_dir=incoming, batch_id="day_03", reports_dir=reports)
+    assert summary.quarantine_total == 2

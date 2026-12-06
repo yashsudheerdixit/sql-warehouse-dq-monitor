@@ -14,7 +14,15 @@ INSERT INTO quarantine_transactions (
     quarantined_at
 )
 SELECT
-    COALESCE(t.transaction_id, md5(COALESCE(t.customer_id, '') || COALESCE(t.product_id, '') || t.batch_id)) AS transaction_id,
+    COALESCE(
+        t.transaction_id,
+        'NULLPK-' || t.batch_id || '-' || CAST(
+            ROW_NUMBER() OVER (
+                PARTITION BY t.batch_id, (t.transaction_id IS NULL)
+                ORDER BY t.transaction_ts NULLS LAST, t.customer_id NULLS LAST, t.product_id NULLS LAST
+            ) AS VARCHAR
+        )
+    ) AS transaction_id,
     t.customer_id,
     t.product_id,
     t.quantity,

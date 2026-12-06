@@ -18,11 +18,11 @@ from pathlib import Path
 from typing import Any
 
 BATCH_METADATA: tuple[tuple[str, str], ...] = (
-    ("day_01", "2026-12-01"),
-    ("day_02", "2026-12-02"),
-    ("day_03", "2026-12-03"),
-    ("day_04", "2026-12-04"),
-    ("day_05", "2026-12-05"),
+    ("day_01", "2026-11-28"),
+    ("day_02", "2026-11-29"),
+    ("day_03", "2026-11-30"),
+    ("day_04", "2026-12-01"),
+    ("day_05", "2026-12-02"),
 )
 
 CITIES = ["Austin, TX", "Seattle, WA", "Chicago, IL", "New York, NY", "Denver, CO"]
@@ -217,7 +217,7 @@ def generate_batches(
         elif batch_name == "day_04":
             # Inject 25 late-arriving orders (from Day 2/3) + 20 re-sent Day 3 transactions
             for i in range(25):
-                late_date = "2026-12-02" if i % 2 == 0 else "2026-12-03"
+                late_date = "2026-11-29" if i % 2 == 0 else "2026-11-30"
                 pid = rng.choice(prod_ids)
                 batch_txns.append(
                     {

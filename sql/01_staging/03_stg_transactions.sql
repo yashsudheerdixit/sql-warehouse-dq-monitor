@@ -15,7 +15,8 @@ WITH cleaned AS (
         LOWER(COALESCE(NULLIF(TRIM(order_status), ''), 'completed')) AS order_status,
         TRY_CAST(TRIM(transaction_ts) AS TIMESTAMP) AS transaction_ts,
         batch_id,
-        _ingested_at
+        _ingested_at,
+        ROW_NUMBER() OVER () AS _raw_seq
     FROM raw_transactions
     WHERE batch_id = '{batch_id}'
 ),
@@ -23,7 +24,7 @@ ranked AS (
     SELECT
         *,
         ROW_NUMBER() OVER (
-            PARTITION BY COALESCE(transaction_id, md5(CAST(_ingested_at AS VARCHAR) || COALESCE(customer_id, '')))
+            PARTITION BY COALESCE(transaction_id, 'NULLPK-' || batch_id || '-' || CAST(_raw_seq AS VARCHAR))
             ORDER BY transaction_ts DESC NULLS LAST, _ingested_at DESC
         ) AS _rn
     FROM cleaned

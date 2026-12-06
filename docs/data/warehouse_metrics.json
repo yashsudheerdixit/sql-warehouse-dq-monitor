@@ -1,12 +1,12 @@
 {
-  "exported_at": "2026-12-06T11:10:10.966020+00:00",
+  "exported_at": "2026-12-06T11:41:42.177026+00:00",
   "table_counts": {
     "dim_customer_scd2": 743,
     "dim_product": 120,
     "fact_sales": 4445,
     "quarantine_transactions": 40,
     "mart_customer_ltv": 568,
-    "mart_monthly_cohort_revenue": 1,
+    "mart_monthly_cohort_revenue": 3,
     "mart_category_performance": 25
   },
   "batch_log": [
@@ -53,34 +53,34 @@
   ],
   "daily_revenue": [
     {
-      "order_date": "2026-12-01",
+      "order_date": "2026-11-28",
       "orders": 1000,
       "revenue": 312942.44
     },
     {
-      "order_date": "2026-12-02",
+      "order_date": "2026-11-29",
       "orders": 1013,
       "revenue": 313449.0
     },
     {
-      "order_date": "2026-12-03",
+      "order_date": "2026-11-30",
       "orders": 1012,
       "revenue": 309021.66
     },
     {
-      "order_date": "2026-12-04",
+      "order_date": "2026-12-01",
       "orders": 1000,
       "revenue": 317324.39
     },
     {
-      "order_date": "2026-12-05",
+      "order_date": "2026-12-02",
       "orders": 420,
       "revenue": 51375.73
     }
   ],
   "category_performance": [
     {
-      "order_date": "2026-12-01",
+      "order_date": "2026-11-28",
       "category": "Fitness",
       "total_orders": 270,
       "units_sold": 685,
@@ -89,7 +89,7 @@
       "daily_category_rank": 1
     },
     {
-      "order_date": "2026-12-01",
+      "order_date": "2026-11-28",
       "category": "Books",
       "total_orders": 215,
       "units_sold": 554,
@@ -98,7 +98,7 @@
       "daily_category_rank": 2
     },
     {
-      "order_date": "2026-12-01",
+      "order_date": "2026-11-28",
       "category": "Electronics",
       "total_orders": 181,
       "units_sold": 417,
@@ -107,7 +107,7 @@
       "daily_category_rank": 3
     },
     {
-      "order_date": "2026-12-01",
+      "order_date": "2026-11-28",
       "category": "Home",
       "total_orders": 164,
       "units_sold": 425,
@@ -116,7 +116,7 @@
       "daily_category_rank": 4
     },
     {
-      "order_date": "2026-12-01",
+      "order_date": "2026-11-28",
       "category": "Apparel",
       "total_orders": 170,
       "units_sold": 425,
@@ -125,7 +125,7 @@
       "daily_category_rank": 5
     },
     {
-      "order_date": "2026-12-02",
+      "order_date": "2026-11-29",
       "category": "Fitness",
       "total_orders": 256,
       "units_sold": 667,
@@ -134,7 +134,7 @@
       "daily_category_rank": 1
     },
     {
-      "order_date": "2026-12-02",
+      "order_date": "2026-11-29",
       "category": "Books",
       "total_orders": 198,
       "units_sold": 476,
@@ -143,7 +143,7 @@
       "daily_category_rank": 2
     },
     {
-      "order_date": "2026-12-02",
+      "order_date": "2026-11-29",
       "category": "Apparel",
       "total_orders": 203,
       "units_sold": 518,
@@ -152,7 +152,7 @@
       "daily_category_rank": 3
     },
     {
-      "order_date": "2026-12-02",
+      "order_date": "2026-11-29",
       "category": "Electronics",
       "total_orders": 183,
       "units_sold": 447,
@@ -161,7 +161,7 @@
       "daily_category_rank": 4
     },
     {
-      "order_date": "2026-12-02",
+      "order_date": "2026-11-29",
       "category": "Home",
       "total_orders": 173,
       "units_sold": 421,
@@ -170,7 +170,7 @@
       "daily_category_rank": 5
     },
     {
-      "order_date": "2026-12-03",
+      "order_date": "2026-11-30",
       "category": "Fitness",
       "total_orders": 266,
       "units_sold": 665,
@@ -179,7 +179,7 @@
       "daily_category_rank": 1
     },
     {
-      "order_date": "2026-12-03",
+      "order_date": "2026-11-30",
       "category": "Books",
       "total_orders": 205,
       "units_sold": 478,
@@ -188,7 +188,7 @@
       "daily_category_rank": 2
     },
     {
-      "order_date": "2026-12-03",
+      "order_date": "2026-11-30",
       "category": "Home",
       "total_orders": 190,
       "units_sold": 483,
@@ -197,7 +197,7 @@
       "daily_category_rank": 3
     },
     {
-      "order_date": "2026-12-03",
+      "order_date": "2026-11-30",
       "category": "Electronics",
       "total_orders": 172,
       "units_sold": 422,
@@ -206,7 +206,7 @@
       "daily_category_rank": 4
     },
     {
-      "order_date": "2026-12-03",
+      "order_date": "2026-11-30",
       "category": "Apparel",
       "total_orders": 179,
       "units_sold": 447,
@@ -215,7 +215,7 @@
       "daily_category_rank": 5
     },
     {
-      "order_date": "2026-12-04",
+      "order_date": "2026-12-01",
       "category": "Books",
       "total_orders": 255,
       "units_sold": 647,
@@ -224,7 +224,7 @@
       "daily_category_rank": 1
     },
     {
-      "order_date": "2026-12-04",
+      "order_date": "2026-12-01",
       "category": "Fitness",
       "total_orders": 247,
       "units_sold": 614,
@@ -233,7 +233,7 @@
       "daily_category_rank": 2
     },
     {
-      "order_date": "2026-12-04",
+      "order_date": "2026-12-01",
       "category": "Home",
       "total_orders": 176,
       "units_sold": 446,
@@ -242,7 +242,7 @@
       "daily_category_rank": 3
     },
     {
-      "order_date": "2026-12-04",
+      "order_date": "2026-12-01",
       "category": "Apparel",
       "total_orders": 172,
       "units_sold": 438,
@@ -251,7 +251,7 @@
       "daily_category_rank": 4
     },
     {
-      "order_date": "2026-12-04",
+      "order_date": "2026-12-01",
       "category": "Electronics",
       "total_orders": 150,
       "units_sold": 357,
@@ -260,7 +260,7 @@
       "daily_category_rank": 5
     },
     {
-      "order_date": "2026-12-05",
+      "order_date": "2026-12-02",
       "category": "Books",
       "total_orders": 106,
       "units_sold": 106,
@@ -269,7 +269,7 @@
       "daily_category_rank": 1
     },
     {
-      "order_date": "2026-12-05",
+      "order_date": "2026-12-02",
       "category": "Fitness",
       "total_orders": 98,
       "units_sold": 98,
@@ -278,7 +278,7 @@
       "daily_category_rank": 2
     },
     {
-      "order_date": "2026-12-05",
+      "order_date": "2026-12-02",
       "category": "Apparel",
       "total_orders": 90,
       "units_sold": 90,
@@ -287,7 +287,7 @@
       "daily_category_rank": 3
     },
     {
-      "order_date": "2026-12-05",
+      "order_date": "2026-12-02",
       "category": "Home",
       "total_orders": 65,
       "units_sold": 65,
@@ -296,7 +296,7 @@
       "daily_category_rank": 4
     },
     {
-      "order_date": "2026-12-05",
+      "order_date": "2026-12-02",
       "category": "Electronics",
       "total_orders": 61,
       "units_sold": 61,
@@ -403,8 +403,8 @@
       "address": "721 Market St",
       "city": "Chicago, IL",
       "tier": "Silver",
-      "effective_from": "2026-12-01T07:59:34",
-      "effective_to": "2026-12-03T07:06:30",
+      "effective_from": "2026-11-28T07:59:34",
+      "effective_to": "2026-11-30T07:06:30",
       "is_current": false,
       "batch_id": "day_01"
     },
@@ -413,8 +413,8 @@
       "address": "878 Oak Ave",
       "city": "Denver, CO",
       "tier": "Gold",
-      "effective_from": "2026-12-03T07:06:30",
-      "effective_to": "2026-12-05T08:27:39",
+      "effective_from": "2026-11-30T07:06:30",
+      "effective_to": "2026-12-02T08:27:39",
       "is_current": false,
       "batch_id": "day_03"
     },
@@ -423,7 +423,7 @@
       "address": "965 Oak Ave",
       "city": "Chicago, IL",
       "tier": "Platinum",
-      "effective_from": "2026-12-05T08:27:39",
+      "effective_from": "2026-12-02T08:27:39",
       "effective_to": null,
       "is_current": true,
       "batch_id": "day_05"
@@ -433,8 +433,8 @@
       "address": "440 Market St",
       "city": "Austin, TX",
       "tier": "Silver",
-      "effective_from": "2026-12-01T07:17:10",
-      "effective_to": "2026-12-02T10:56:28",
+      "effective_from": "2026-11-28T07:17:10",
+      "effective_to": "2026-11-29T10:56:28",
       "is_current": false,
       "batch_id": "day_01"
     },
@@ -443,8 +443,8 @@
       "address": "310 Oak Ave",
       "city": "New York, NY",
       "tier": "Gold",
-      "effective_from": "2026-12-02T10:56:28",
-      "effective_to": "2026-12-04T08:30:44",
+      "effective_from": "2026-11-29T10:56:28",
+      "effective_to": "2026-12-01T08:30:44",
       "is_current": false,
       "batch_id": "day_02"
     },
@@ -453,7 +453,7 @@
       "address": "639 Oak Ave",
       "city": "Denver, CO",
       "tier": "Platinum",
-      "effective_from": "2026-12-04T08:30:44",
+      "effective_from": "2026-12-01T08:30:44",
       "effective_to": null,
       "is_current": true,
       "batch_id": "day_04"
@@ -463,8 +463,8 @@
       "address": "836 Market St",
       "city": "New York, NY",
       "tier": "Gold",
-      "effective_from": "2026-12-01T09:53:58",
-      "effective_to": "2026-12-02T07:57:11",
+      "effective_from": "2026-11-28T09:53:58",
+      "effective_to": "2026-11-29T07:57:11",
       "is_current": false,
       "batch_id": "day_01"
     },
@@ -473,8 +473,8 @@
       "address": "284 Oak Ave",
       "city": "Chicago, IL",
       "tier": "Platinum",
-      "effective_from": "2026-12-02T07:57:11",
-      "effective_to": "2026-12-05T09:17:51",
+      "effective_from": "2026-11-29T07:57:11",
+      "effective_to": "2026-12-02T09:17:51",
       "is_current": false,
       "batch_id": "day_02"
     },
@@ -483,7 +483,7 @@
       "address": "707 Oak Ave",
       "city": "Austin, TX",
       "tier": "Gold",
-      "effective_from": "2026-12-05T09:17:51",
+      "effective_from": "2026-12-02T09:17:51",
       "effective_to": null,
       "is_current": true,
       "batch_id": "day_05"
@@ -493,8 +493,8 @@
       "address": "814 Market St",
       "city": "Chicago, IL",
       "tier": "Bronze",
-      "effective_from": "2026-12-01T09:14:54",
-      "effective_to": "2026-12-03T10:31:00",
+      "effective_from": "2026-11-28T09:14:54",
+      "effective_to": "2026-11-30T10:31:00",
       "is_current": false,
       "batch_id": "day_01"
     },
@@ -503,8 +503,8 @@
       "address": "713 Oak Ave",
       "city": "Austin, TX",
       "tier": "Silver",
-      "effective_from": "2026-12-03T10:31:00",
-      "effective_to": "2026-12-04T10:18:28",
+      "effective_from": "2026-11-30T10:31:00",
+      "effective_to": "2026-12-01T10:18:28",
       "is_current": false,
       "batch_id": "day_03"
     },
@@ -513,7 +513,7 @@
       "address": "628 Oak Ave",
       "city": "Chicago, IL",
       "tier": "Gold",
-      "effective_from": "2026-12-04T10:18:28",
+      "effective_from": "2026-12-01T10:18:28",
       "effective_to": null,
       "is_current": true,
       "batch_id": "day_04"
@@ -523,8 +523,8 @@
       "address": "564 Market St",
       "city": "Denver, CO",
       "tier": "Silver",
-      "effective_from": "2026-12-01T09:37:47",
-      "effective_to": "2026-12-04T08:54:55",
+      "effective_from": "2026-11-28T09:37:47",
+      "effective_to": "2026-12-01T08:54:55",
       "is_current": false,
       "batch_id": "day_01"
     },
@@ -533,8 +533,8 @@
       "address": "745 Oak Ave",
       "city": "Seattle, WA",
       "tier": "Gold",
-      "effective_from": "2026-12-04T08:54:55",
-      "effective_to": "2026-12-05T08:11:40",
+      "effective_from": "2026-12-01T08:54:55",
+      "effective_to": "2026-12-02T08:11:40",
       "is_current": false,
       "batch_id": "day_04"
     },
@@ -543,7 +543,7 @@
       "address": "320 Oak Ave",
       "city": "Austin, TX",
       "tier": "Platinum",
-      "effective_from": "2026-12-05T08:11:40",
+      "effective_from": "2026-12-02T08:11:40",
       "effective_to": null,
       "is_current": true,
       "batch_id": "day_05"
@@ -567,7 +567,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
-      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+      "checked_at": "2026-12-06T11:41:38.810568+00:00"
     },
     {
       "batch_id": "day_01",
@@ -580,7 +580,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+      "checked_at": "2026-12-06T11:41:38.810568+00:00"
     },
     {
       "batch_id": "day_01",
@@ -593,7 +593,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
-      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+      "checked_at": "2026-12-06T11:41:38.810568+00:00"
     },
     {
       "batch_id": "day_01",
@@ -606,7 +606,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+      "checked_at": "2026-12-06T11:41:38.810568+00:00"
     },
     {
       "batch_id": "day_01",
@@ -619,7 +619,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
-      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+      "checked_at": "2026-12-06T11:41:38.810568+00:00"
     },
     {
       "batch_id": "day_01",
@@ -632,7 +632,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
-      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+      "checked_at": "2026-12-06T11:41:38.810568+00:00"
     },
     {
       "batch_id": "day_01",
@@ -645,7 +645,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check client timezone conversion and clock skew at checkout service.",
-      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+      "checked_at": "2026-12-06T11:41:38.810568+00:00"
     },
     {
       "batch_id": "day_01",
@@ -658,7 +658,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
-      "checked_at": "2026-12-06T11:09:23.390096+00:00"
+      "checked_at": "2026-12-06T11:41:38.810568+00:00"
     },
     {
       "batch_id": "day_02",
@@ -671,7 +671,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
-      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+      "checked_at": "2026-12-06T11:41:39.293932+00:00"
     },
     {
       "batch_id": "day_02",
@@ -684,7 +684,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+      "checked_at": "2026-12-06T11:41:39.293932+00:00"
     },
     {
       "batch_id": "day_02",
@@ -697,7 +697,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
-      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+      "checked_at": "2026-12-06T11:41:39.293932+00:00"
     },
     {
       "batch_id": "day_02",
@@ -710,7 +710,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+      "checked_at": "2026-12-06T11:41:39.293932+00:00"
     },
     {
       "batch_id": "day_02",
@@ -723,7 +723,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
-      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+      "checked_at": "2026-12-06T11:41:39.293932+00:00"
     },
     {
       "batch_id": "day_02",
@@ -734,41 +734,41 @@
       "status": "FAIL",
       "failing_count": 35,
       "sample_failing_ids": [
-        "TXN-20261202-001015",
-        "TXN-20261202-001759",
-        "TXN-20261202-001950",
-        "TXN-20261202-001175",
-        "TXN-20261202-001475"
+        "TXN-20261129-001512",
+        "TXN-20261129-001187",
+        "TXN-20261129-001848",
+        "TXN-20261129-001938",
+        "TXN-20261129-001199"
       ],
       "sample_details": [
         {
-          "failing_id": "TXN-20261202-001015",
+          "failing_id": "TXN-20261129-001512",
           "duplicate_count": 2,
           "batch_id": "day_02"
         },
         {
-          "failing_id": "TXN-20261202-001759",
+          "failing_id": "TXN-20261129-001187",
           "duplicate_count": 2,
           "batch_id": "day_02"
         },
         {
-          "failing_id": "TXN-20261202-001950",
+          "failing_id": "TXN-20261129-001848",
           "duplicate_count": 2,
           "batch_id": "day_02"
         },
         {
-          "failing_id": "TXN-20261202-001175",
+          "failing_id": "TXN-20261129-001938",
           "duplicate_count": 2,
           "batch_id": "day_02"
         },
         {
-          "failing_id": "TXN-20261202-001475",
+          "failing_id": "TXN-20261129-001199",
           "duplicate_count": 2,
           "batch_id": "day_02"
         }
       ],
       "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
-      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+      "checked_at": "2026-12-06T11:41:39.293932+00:00"
     },
     {
       "batch_id": "day_02",
@@ -781,7 +781,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check client timezone conversion and clock skew at checkout service.",
-      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+      "checked_at": "2026-12-06T11:41:39.293932+00:00"
     },
     {
       "batch_id": "day_02",
@@ -794,7 +794,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
-      "checked_at": "2026-12-06T11:09:23.919999+00:00"
+      "checked_at": "2026-12-06T11:41:39.293932+00:00"
     },
     {
       "batch_id": "day_03",
@@ -807,7 +807,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
-      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+      "checked_at": "2026-12-06T11:41:39.794478+00:00"
     },
     {
       "batch_id": "day_03",
@@ -818,29 +818,35 @@
       "status": "FAIL",
       "failing_count": 15,
       "sample_failing_ids": [
-        "TXN-NULLFK-0001",
-        "TXN-NULLFK-0004",
-        "TXN-NULLFK-0010",
-        "TXN-NULLFK-0014",
-        "TXN-NULLFK-0002"
+        "TXN-NULLFK-0002",
+        "TXN-NULLFK-0003",
+        "TXN-NULLFK-0000",
+        "TXN-NULLFK-0006",
+        "TXN-NULLFK-0014"
       ],
       "sample_details": [
         {
-          "failing_id": "TXN-NULLFK-0001",
-          "customer_id": "CUST-00148",
-          "product_id": null,
-          "batch_id": "day_03"
-        },
-        {
-          "failing_id": "TXN-NULLFK-0004",
+          "failing_id": "TXN-NULLFK-0002",
           "customer_id": null,
           "product_id": "PROD-0004",
           "batch_id": "day_03"
         },
         {
-          "failing_id": "TXN-NULLFK-0010",
+          "failing_id": "TXN-NULLFK-0003",
+          "customer_id": "CUST-00325",
+          "product_id": null,
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NULLFK-0000",
           "customer_id": null,
-          "product_id": "PROD-0041",
+          "product_id": "PROD-0076",
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NULLFK-0006",
+          "customer_id": null,
+          "product_id": "PROD-0025",
           "batch_id": "day_03"
         },
         {
@@ -848,16 +854,10 @@
           "customer_id": null,
           "product_id": "PROD-0090",
           "batch_id": "day_03"
-        },
-        {
-          "failing_id": "TXN-NULLFK-0002",
-          "customer_id": null,
-          "product_id": "PROD-0004",
-          "batch_id": "day_03"
         }
       ],
       "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+      "checked_at": "2026-12-06T11:41:39.794478+00:00"
     },
     {
       "batch_id": "day_03",
@@ -870,7 +870,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
-      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+      "checked_at": "2026-12-06T11:41:39.794478+00:00"
     },
     {
       "batch_id": "day_03",
@@ -881,23 +881,17 @@
       "status": "FAIL",
       "failing_count": 10,
       "sample_failing_ids": [
-        "TXN-ORPHAN-0004",
-        "TXN-ORPHAN-0005",
+        "TXN-ORPHAN-0009",
         "TXN-ORPHAN-0007",
         "TXN-ORPHAN-0003",
-        "TXN-ORPHAN-0008"
+        "TXN-ORPHAN-0008",
+        "TXN-ORPHAN-0000"
       ],
       "sample_details": [
         {
-          "failing_id": "TXN-ORPHAN-0004",
-          "customer_id": "CUST-UNKNOWN-904",
-          "product_id": "PROD-0058",
-          "batch_id": "day_03"
-        },
-        {
-          "failing_id": "TXN-ORPHAN-0005",
-          "customer_id": "CUST-UNKNOWN-905",
-          "product_id": "PROD-0082",
+          "failing_id": "TXN-ORPHAN-0009",
+          "customer_id": "CUST-UNKNOWN-909",
+          "product_id": "PROD-0039",
           "batch_id": "day_03"
         },
         {
@@ -917,10 +911,16 @@
           "customer_id": "CUST-UNKNOWN-908",
           "product_id": "PROD-0100",
           "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-ORPHAN-0000",
+          "customer_id": "CUST-UNKNOWN-900",
+          "product_id": "PROD-0076",
+          "batch_id": "day_03"
         }
       ],
       "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+      "checked_at": "2026-12-06T11:41:39.794478+00:00"
     },
     {
       "batch_id": "day_03",
@@ -933,7 +933,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
-      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+      "checked_at": "2026-12-06T11:41:39.794478+00:00"
     },
     {
       "batch_id": "day_03",
@@ -946,7 +946,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
-      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+      "checked_at": "2026-12-06T11:41:39.794478+00:00"
     },
     {
       "batch_id": "day_03",
@@ -959,7 +959,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check client timezone conversion and clock skew at checkout service.",
-      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+      "checked_at": "2026-12-06T11:41:39.794478+00:00"
     },
     {
       "batch_id": "day_03",
@@ -970,46 +970,46 @@
       "status": "FAIL",
       "failing_count": 15,
       "sample_failing_ids": [
-        "TXN-NEGQTY-0011",
-        "TXN-NEGQTY-0002",
-        "TXN-NEGQTY-0004",
-        "TXN-NEGQTY-0007",
-        "TXN-NEGQTY-0012"
+        "TXN-NEGQTY-0000",
+        "TXN-NEGQTY-0005",
+        "TXN-NEGQTY-0008",
+        "TXN-NEGQTY-0014",
+        "TXN-NEGQTY-0003"
       ],
       "sample_details": [
         {
-          "failing_id": "TXN-NEGQTY-0011",
-          "quantity": -5,
-          "unit_price": 66.51,
-          "batch_id": "day_03"
-        },
-        {
-          "failing_id": "TXN-NEGQTY-0002",
-          "quantity": -2,
-          "unit_price": 107.27,
-          "batch_id": "day_03"
-        },
-        {
-          "failing_id": "TXN-NEGQTY-0004",
+          "failing_id": "TXN-NEGQTY-0000",
           "quantity": -3,
-          "unit_price": 73.97,
+          "unit_price": 164.91,
           "batch_id": "day_03"
         },
         {
-          "failing_id": "TXN-NEGQTY-0007",
+          "failing_id": "TXN-NEGQTY-0005",
+          "quantity": -4,
+          "unit_price": 171.29,
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NEGQTY-0008",
+          "quantity": -3,
+          "unit_price": 82.75,
+          "batch_id": "day_03"
+        },
+        {
+          "failing_id": "TXN-NEGQTY-0014",
           "quantity": -5,
-          "unit_price": 23.57,
+          "unit_price": 76.92,
           "batch_id": "day_03"
         },
         {
-          "failing_id": "TXN-NEGQTY-0012",
-          "quantity": -2,
-          "unit_price": 118.75,
+          "failing_id": "TXN-NEGQTY-0003",
+          "quantity": -3,
+          "unit_price": 107.03,
           "batch_id": "day_03"
         }
       ],
       "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
-      "checked_at": "2026-12-06T11:09:24.448785+00:00"
+      "checked_at": "2026-12-06T11:41:39.794478+00:00"
     },
     {
       "batch_id": "day_04",
@@ -1022,7 +1022,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
-      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+      "checked_at": "2026-12-06T11:41:41.677880+00:00"
     },
     {
       "batch_id": "day_04",
@@ -1035,7 +1035,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+      "checked_at": "2026-12-06T11:41:41.677880+00:00"
     },
     {
       "batch_id": "day_04",
@@ -1048,7 +1048,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
-      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+      "checked_at": "2026-12-06T11:41:41.677880+00:00"
     },
     {
       "batch_id": "day_04",
@@ -1061,7 +1061,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+      "checked_at": "2026-12-06T11:41:41.677880+00:00"
     },
     {
       "batch_id": "day_04",
@@ -1074,7 +1074,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
-      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+      "checked_at": "2026-12-06T11:41:41.677880+00:00"
     },
     {
       "batch_id": "day_04",
@@ -1087,7 +1087,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
-      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+      "checked_at": "2026-12-06T11:41:41.677880+00:00"
     },
     {
       "batch_id": "day_04",
@@ -1100,7 +1100,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check client timezone conversion and clock skew at checkout service.",
-      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+      "checked_at": "2026-12-06T11:41:41.677880+00:00"
     },
     {
       "batch_id": "day_04",
@@ -1113,7 +1113,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
-      "checked_at": "2026-12-06T11:09:26.276933+00:00"
+      "checked_at": "2026-12-06T11:41:41.677880+00:00"
     },
     {
       "batch_id": "day_05",
@@ -1124,11 +1124,11 @@
       "status": "FAIL",
       "failing_count": 1,
       "sample_failing_ids": [
-        "2026-12-05"
+        "2026-12-02"
       ],
       "sample_details": [
         {
-          "failing_id": "2026-12-05",
+          "failing_id": "2026-12-02",
           "daily_revenue": 51375.73,
           "prev_day_revenue": 317324.39,
           "daily_orders": 420,
@@ -1136,7 +1136,7 @@
         }
       ],
       "remediation": "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date.",
-      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+      "checked_at": "2026-12-06T11:41:40.863772+00:00"
     },
     {
       "batch_id": "day_05",
@@ -1149,7 +1149,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+      "checked_at": "2026-12-06T11:41:40.863772+00:00"
     },
     {
       "batch_id": "day_05",
@@ -1162,7 +1162,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql.",
-      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+      "checked_at": "2026-12-06T11:41:40.863772+00:00"
     },
     {
       "batch_id": "day_05",
@@ -1175,7 +1175,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions.",
-      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+      "checked_at": "2026-12-06T11:41:40.863772+00:00"
     },
     {
       "batch_id": "day_05",
@@ -1188,7 +1188,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load.",
-      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+      "checked_at": "2026-12-06T11:41:40.863772+00:00"
     },
     {
       "batch_id": "day_05",
@@ -1201,7 +1201,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event.",
-      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+      "checked_at": "2026-12-06T11:41:40.863772+00:00"
     },
     {
       "batch_id": "day_05",
@@ -1214,7 +1214,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Check client timezone conversion and clock skew at checkout service.",
-      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+      "checked_at": "2026-12-06T11:41:40.863772+00:00"
     },
     {
       "batch_id": "day_05",
@@ -1227,7 +1227,7 @@
       "sample_failing_ids": [],
       "sample_details": [],
       "remediation": "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY.",
-      "checked_at": "2026-12-06T11:09:25.423407+00:00"
+      "checked_at": "2026-12-06T11:41:40.863772+00:00"
     }
   ]
 }
