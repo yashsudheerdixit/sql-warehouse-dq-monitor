@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# DuckDB & generated incoming batches
+/warehouse/*.duckdb
+/warehouse/*.duckdb.wal
+/data/incoming/*
+!/data/incoming/.gitkeep
+/reports/*
+!/reports/.gitkeep
+.env
