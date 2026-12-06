@@ -1,0 +1,155 @@
+rules:
+  - id: completeness_null_critical_keys
+    name: "Staging Completeness: Null Critical Keys"
+    category: "Completeness"
+    severity: "HIGH"
+    description: "Checks staged transactions for null transaction_id, customer_id, or product_id."
+    remediation: "Inspect upstream POS/checkout producer for missing required ID fields; isolate bad rows into quarantine_transactions."
+    sql: |
+      SELECT
+        COALESCE(transaction_id, '<NULL_TXN_ID>') AS failing_id,
+        customer_id,
+        product_id,
+        batch_id
+      FROM stg_transactions
+      WHERE transaction_id IS NULL
+         OR customer_id IS NULL
+         OR product_id IS NULL
+
+  - id: uniqueness_raw_transactions
+    name: "Inbound Uniqueness: Duplicate Transaction IDs"
+    category: "Uniqueness"
+    severity: "MEDIUM"
+    description: "Detects duplicate transaction_id records delivered inside the raw batch before staging deduplication."
+    remediation: "Confirm upstream retry/webhook idempotency keys; ROW_NUMBER() in 03_stg_transactions.sql retains the latest event."
+    sql: |
+      SELECT
+        transaction_id AS failing_id,
+        COUNT(*) AS duplicate_count,
+        batch_id
+      FROM raw_transactions
+      WHERE batch_id = '{batch_id}'
+        AND transaction_id IS NOT NULL
+      GROUP BY transaction_id, batch_id
+      HAVING COUNT(*) > 1
+
+  - id: uniqueness_fact_sales_pk
+    name: "Warehouse Uniqueness: Duplicate Fact Primary Keys"
+    category: "Uniqueness"
+    severity: "CRITICAL"
+    description: "Verifies fact_sales contains zero duplicate transaction_id primary keys."
+    remediation: "Verify ON CONFLICT / MERGE key constraints on fact_sales and re-run idempotent warehouse load."
+    sql: |
+      SELECT
+        transaction_id AS failing_id,
+        COUNT(*) AS row_count
+      FROM fact_sales
+      GROUP BY transaction_id
+      HAVING COUNT(*) > 1
+
+  - id: referential_integrity_staging_fks
+    name: "Staging Referential Integrity: Orphan Foreign Keys"
+    category: "Referential Integrity"
+    severity: "HIGH"
+    description: "Detects non-null customer_id or product_id values in stg_transactions missing from dimensions."
+    remediation: "Check dimension arrival order or missing master-data sync; orphaned records are routed to quarantine_transactions."
+    sql: |
+      SELECT
+        COALESCE(t.transaction_id, '<NULL_TXN_ID>') AS failing_id,
+        t.customer_id,
+        t.product_id,
+        t.batch_id
+      FROM stg_transactions AS t
+      WHERE (t.customer_id IS NOT NULL AND NOT EXISTS (
+          SELECT 1 FROM dim_customer_scd2 AS c WHERE c.customer_id = t.customer_id
+      ))
+      OR (t.product_id IS NOT NULL AND NOT EXISTS (
+          SELECT 1 FROM dim_product AS p WHERE p.product_id = t.product_id
+      ))
+
+  - id: referential_integrity_fact_sks
+    name: "Warehouse Referential Integrity: Orphan Surrogate Keys"
+    category: "Referential Integrity"
+    severity: "CRITICAL"
+    description: "Ensures every fact_sales row maps cleanly to valid dim_customer_scd2 and dim_product surrogate keys."
+    remediation: "Investigate dimension cleanup or broken surrogate key lookup in 03_fact_sales.sql."
+    sql: |
+      SELECT
+        f.transaction_id AS failing_id,
+        f.customer_sk,
+        f.product_sk
+      FROM fact_sales AS f
+      WHERE NOT EXISTS (SELECT 1 FROM dim_customer_scd2 AS c WHERE c.customer_sk = f.customer_sk)
+         OR NOT EXISTS (SELECT 1 FROM dim_product AS p WHERE p.product_sk = f.product_sk)
+
+  - id: validity_negative_quantity_or_price
+    name: "Staging Validity: Non-Positive Quantity or Unit Price"
+    category: "Validity"
+    severity: "HIGH"
+    description: "Flags staged transactions with quantity <= 0 or unit_price <= 0."
+    remediation: "Validate upstream refund vs purchase event separation; invalid rows are quarantined with NON_POSITIVE_QUANTITY."
+    sql: |
+      SELECT
+        COALESCE(transaction_id, '<NULL_TXN_ID>') AS failing_id,
+        quantity,
+        unit_price,
+        batch_id
+      FROM stg_transactions
+      WHERE quantity IS NULL
+         OR quantity <= 0
+         OR unit_price IS NULL
+         OR unit_price <= 0
+
+  - id: validity_future_transaction_dates
+    name: "Staging Validity: Future Transaction Timestamps"
+    category: "Validity"
+    severity: "HIGH"
+    description: "Flags transactions with timestamps more than 1 day ahead of current warehouse clock."
+    remediation: "Check client timezone conversion and clock skew at checkout service."
+    sql: |
+      SELECT
+        COALESCE(transaction_id, '<NULL_TXN_ID>') AS failing_id,
+        transaction_ts,
+        batch_id
+      FROM stg_transactions
+      WHERE transaction_ts > CURRENT_TIMESTAMP + INTERVAL '1 day'
+
+  - id: anomaly_daily_revenue_drop
+    name: "Anomaly Detection: >30% Day-over-Day Revenue Drop"
+    category: "Anomaly Detection"
+    severity: "CRITICAL"
+    description: "Uses SQL LAG() over daily fact_sales revenue to detect drops exceeding 30% vs the prior day."
+    remediation: "Check upstream checkout outage, partial file delivery, or payment gateway failure for the flagged order_date."
+    sql: |
+      WITH batch_target_date AS (
+          SELECT MAX(order_date) AS target_order_date
+          FROM stg_transactions
+      ),
+      daily AS (
+          SELECT
+              order_date,
+              CAST(SUM(net_amount) AS DECIMAL(14, 2)) AS daily_revenue,
+              COUNT(DISTINCT transaction_id) AS daily_orders
+          FROM fact_sales
+          GROUP BY order_date
+      ),
+      lagged AS (
+          SELECT
+              order_date,
+              daily_revenue,
+              daily_orders,
+              LAG(daily_revenue) OVER (ORDER BY order_date ASC) AS prev_day_revenue
+          FROM daily
+      )
+      SELECT
+          CAST(l.order_date AS VARCHAR) AS failing_id,
+          CAST(l.daily_revenue AS DOUBLE) AS daily_revenue,
+          CAST(l.prev_day_revenue AS DOUBLE) AS prev_day_revenue,
+          l.daily_orders,
+          ROUND(((l.daily_revenue - l.prev_day_revenue) * 100.0) / l.prev_day_revenue, 2) AS pct_change
+      FROM lagged AS l
+      CROSS JOIN batch_target_date AS b
+      WHERE l.order_date = b.target_order_date
+        AND l.prev_day_revenue IS NOT NULL
+        AND l.prev_day_revenue > 0
+        AND ((l.prev_day_revenue - l.daily_revenue) / l.prev_day_revenue) > 0.30
