@@ -108,9 +108,9 @@ h2 { font-size: 1.05rem; font-weight: 600; }
   padding: 1.15rem 1.25rem;
 }
 
-.kpi-card { display: flex; flex-direction: column; gap: 0.35rem; }
+.kpi-card { display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; }
 .kpi-label { font-size: 0.8rem; color: var(--text-muted); font-weight: 500; }
-.kpi-value { font-size: 1.7rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.kpi-value { font-size: clamp(1.15rem, 1.65vw, 1.55rem); font-weight: 700; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; line-height: 1.2; }
 .kpi-foot { font-size: 0.78rem; color: var(--text-muted); }
 
 .text-emerald { color: var(--emerald); }
