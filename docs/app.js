@@ -1,6 +1,13 @@
 let cached = null;
 
 const fmtInt = (n) => new Intl.NumberFormat("en-US").format(n);
+const escapeHtml = (val) =>
+  String(val ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 
 function renderKpis(data) {
   document.getElementById("kpi-facts").textContent = fmtInt(data.table_counts.fact_sales);
@@ -93,14 +100,14 @@ function renderDqTable(filter) {
           : '<span class="pill pill-pass">PASS</span>';
       const samples =
         r.sample_failing_ids && r.sample_failing_ids.length
-          ? r.sample_failing_ids.slice(0, 3).map((s) => `<code>${s}</code>`).join(" ")
+          ? r.sample_failing_ids.slice(0, 3).map((s) => `<code>${escapeHtml(s)}</code>`).join(" ")
           : "&mdash;";
       return `
         <tr>
-          <td><code>${r.batch_id}</code></td>
-          <td>${r.name}</td>
-          <td>${r.category}</td>
-          <td>${r.severity}</td>
+          <td><code>${escapeHtml(r.batch_id)}</code></td>
+          <td>${escapeHtml(r.name)}</td>
+          <td>${escapeHtml(r.category)}</td>
+          <td>${escapeHtml(r.severity)}</td>
           <td>${badge}</td>
           <td class="num">${fmtInt(r.failing_count)}</td>
           <td>${samples}</td>
