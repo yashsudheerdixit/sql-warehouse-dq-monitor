@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import asdict, dataclass
 from datetime import UTC, datetime
 from decimal import Decimal
@@ -44,6 +45,15 @@ def load_dq_rules(rules_path: Path = Path("config/dq_rules.yaml")) -> list[dict[
     return list(payload.get("rules", []))
 
 
+_BATCH_ID_RE = re.compile(r"^[A-Za-z0-9_-]+$")
+
+
+def _validate_batch_id(batch_id: str) -> str:
+    if not _BATCH_ID_RE.fullmatch(batch_id):
+        raise ValueError(f"Invalid batch_id {batch_id!r}; expected [A-Za-z0-9_-]+")
+    return batch_id
+
+
 def evaluate_dq_rules(
     conn: duckdb.DuckDBPyConnection,
     batch_id: str,
@@ -51,6 +61,8 @@ def evaluate_dq_rules(
     sample_limit: int = 5,
 ) -> list[DQRuleResult]:
     """Execute all configured SQL DQ rules and return structured rule results."""
+    batch_id = _validate_batch_id(batch_id)
+    sample_limit = max(1, int(sample_limit))
     rules = load_dq_rules(rules_path)
     checked_at = datetime.now(UTC).isoformat()
     results: list[DQRuleResult] = []

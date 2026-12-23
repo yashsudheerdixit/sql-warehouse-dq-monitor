@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import logging
+import re
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -44,18 +45,26 @@ def _execute_sql_file(conn: duckdb.DuckDBPyConnection, path: Path, **params: str
     conn.execute(sql_text)
 
 
+_ALLOWED_RAW_TABLES = frozenset({"raw_customers", "raw_products", "raw_transactions"})
+_BATCH_ID_RE = re.compile(r"^[A-Za-z0-9_-]+$")
+
+
 def _load_incoming_csvs(
     conn: duckdb.DuckDBPyConnection,
     batch_dir: Path,
     batch_id: str,
 ) -> None:
     """Idempotently load incoming CSVs for a batch_id into raw_* landing tables."""
+    if not _BATCH_ID_RE.fullmatch(batch_id):
+        raise ValueError(f"Invalid batch_id {batch_id!r}; expected [A-Za-z0-9_-]+")
     mappings = (
         ("raw_customers", batch_dir / "customers.csv"),
         ("raw_products", batch_dir / "products.csv"),
         ("raw_transactions", batch_dir / "transactions.csv"),
     )
     for table_name, csv_path in mappings:
+        if table_name not in _ALLOWED_RAW_TABLES:
+            raise ValueError(f"Disallowed target table: {table_name!r}")
         if not csv_path.exists():
             raise FileNotFoundError(f"Expected incoming batch file not found: {csv_path}")
         conn.execute(f"DELETE FROM {table_name} WHERE batch_id = ?", [batch_id])
